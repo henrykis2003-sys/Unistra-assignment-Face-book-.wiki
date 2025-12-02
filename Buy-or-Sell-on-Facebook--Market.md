@@ -46,6 +46,10 @@ Meta Platforms provides Facebook Marketplace to help people buy and sell items i
 
 9. (For sellers) Mark the listing as Sold
 
+see: 
+<img width="954" height="389" alt="Fb Market place" src="https://github.com/user-attachments/assets/d7263cb0-463f-4db7-a4d0-6182324baf3a" />
+
+
 ## Result
 
 * A purchase or sale agreement is made
