@@ -28,7 +28,7 @@ This document explains how to access, play, and interact with games using the Fa
 
 * Camera and microphone permissions (for Live gaming)
 
-## Steps
+## Steps 
 
 ### Access & Play Games on Mobile
 
