@@ -31,6 +31,7 @@ Reels allows you to post short videos on Facebook. This document explains how to
 ### Create and Post a Reel on Mobile
 
 1. Open the Facebook app.
+<img width="295" height="186" alt="Fb Reels 4" src="https://github.com/user-attachments/assets/d0d93c79-9d93-46be-92a1-c57c8285b3f1" />
 
 2. Tap Reels (on the top menu or video section).
 
@@ -79,10 +80,7 @@ Reels allows you to post short videos on Facebook. This document explains how to
 
 * It can reach a wider audience if set to Public.
 
-<img width="946" height="484" alt="Fb Reels" src="https://github.com/user-attachments/assets/580896a7-9364-4e4a-8686-251a3e0fca57" />
-
-<img width="945" height="495" alt="Fb Reels 2" src="https://github.com/user-attachments/assets/c043a1b3-e676-4475-9087-87b5215eed49" />
-
+<img width="171" height="116" alt="Fb Reels 3" src="https://github.com/user-attachments/assets/ba3ea3b5-eb56-42c8-9c99-f134915ce09d" />
 
 
 Reference: https://web.facebook.com/reel/
