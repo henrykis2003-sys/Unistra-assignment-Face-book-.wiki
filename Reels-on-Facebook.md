@@ -12,7 +12,7 @@
 
 ## Summary
 
-This document explains how to create, upload, and share short video content using the Facebook Reels option in the Facebook app or website.
+Reels allows you to post short videos on Facebook. This document explains how to create, upload, and share short video content using the Facebook Reels option in the Facebook app or website.
 
 ## Prerequisites
 
