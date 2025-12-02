@@ -18,13 +18,9 @@ This document explains how to access, play, and interact with games using the Fa
 
 * Active Facebook account
 
-* Internet connection (stable for gameplay or streaming)
+* Internet connection 
 
 * Facebook app installed or access via web browser
-
-* Device capable of running games (phone or computer)
-
-* (Optional) Streaming software or hardware if going Live
 
 * Camera and microphone permissions (for Live gaming)
 
