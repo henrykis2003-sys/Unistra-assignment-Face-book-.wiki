@@ -1,3 +1,5 @@
+_Target users: Facebook users_
+
 # How to Find a Friend on Facebook using Mobile
 
 ## Table of content
