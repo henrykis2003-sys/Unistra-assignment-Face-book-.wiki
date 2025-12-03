@@ -40,9 +40,9 @@ This document explains how to search for and locate a friend using the search to
 
 4. From the results list, look for the correct person using their:
 
-* Profile picture
+   - Profile picture
 
-* Location or mutual friends (if displayed)
+   - Location or mutual friends (if displayed)
 
 5. Tap the profile to open it.
 
