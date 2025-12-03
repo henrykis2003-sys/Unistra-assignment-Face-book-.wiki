@@ -1,4 +1,4 @@
-# How to Find a Friend on Facebook using mobile
+# How to Find a Friend on Facebook using Mobile
 
 ## Table of content
 
