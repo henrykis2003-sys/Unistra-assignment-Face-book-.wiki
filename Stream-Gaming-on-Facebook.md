@@ -1,3 +1,5 @@
+_Target users: Facebook users_
+
 # How to go live when gaming 
 
 ## Table of content
