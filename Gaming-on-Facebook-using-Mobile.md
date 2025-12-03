@@ -1,3 +1,5 @@
+_Target users: Facebook users_
+
 # How to play game on Facebook using Mobile
 
 ## Table of content
