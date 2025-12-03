@@ -1,3 +1,5 @@
+_Target users: Facebook users_
+
 # How to Open a Facebook Account on Mobile
 
 ## Table of content
