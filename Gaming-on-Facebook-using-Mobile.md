@@ -29,6 +29,9 @@ This document explains how to access, play, and interact with games using the Fa
 ### Access & Play Games on Mobile
 
 1. Open the Facebook app.
+<img width="548" height="323" alt="FB Mobile App" src="https://github.com/user-attachments/assets/0b2affba-948c-490d-b966-58b59db85034" />
+
+
 
 2. Tap the menu icon (☰) on the top or bottom of the screen.
 
