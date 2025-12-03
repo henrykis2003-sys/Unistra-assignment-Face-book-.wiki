@@ -1,4 +1,4 @@
-Welcome to the Unistra-assignment-Face-book- wiki!
+_Target users: Facebook users_
 # Summary
 
 Facebook Messenger is an instant messaging application that allows people to communicate quickly and easily through text messages, voice and video calls, and media sharing. It is designed to help individuals stay connected across smartphones, tablets, and computers.
