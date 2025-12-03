@@ -1,3 +1,5 @@
+_Target users: Facebook users_
+
 # How to post photos
 
 ## Table of content
