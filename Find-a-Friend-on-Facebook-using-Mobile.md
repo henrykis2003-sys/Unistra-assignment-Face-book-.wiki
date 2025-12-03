@@ -25,8 +25,12 @@ This document explains how to search for and locate a friend using the search to
 ## Steps
 
 ### Find a Friend on Mobile
+<img width="340" height="189" alt="Fb Find friend mobile" src="https://github.com/user-attachments/assets/2baff5ba-ef30-4493-8c46-9d8f1c526429" />
+
 
 1. Open the Facebook app.
+<img width="547" height="366" alt="Fb Friens on mobile" src="https://github.com/user-attachments/assets/2c680010-4964-4a43-8d01-28f004574200" />
+
 
 2. Tap the search icon 🔍 at the top of the screen.
 
